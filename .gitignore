@@ -1,0 +1,30 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# ChromaDB database
+chroma_db/
+
+# Uploaded PDF documents
+data/
+
+# Generated reports
+reports/
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
